@@ -180,21 +180,18 @@
         
         <button onclick="generateApp()" id="genBtn">Build It 🚀</button>
         
-        {% comment %} Hide | Open | HIDE {% endcomment %}
         <div class="status" id="statusBox">
             <div class="spinner"></div>
             <span>Writing code... please wait...</span>
         </div>
     </div>
-{% comment %} Hide {% endcomment %}
     <div class="preview-area"> 
         <div class="placeholder" id="placeholder">
             <span>⚡</span>
             <h2>Ready to Build</h2>
         </div>
-        {% comment %} Hide | OPEN {% endcomment %}
+      
         <button class="close-btn" id="closeBtn" onclick="resetApp()" title="Close App">×</button>
-        {% comment %} Hide {% endcomment %}
         <iframe id="appFrame"></iframe>
     </div>
 
